@@ -1,0 +1,15 @@
+<ui:UXML xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:ui="UnityEngine.UIElements" xmlns:uie="UnityEditor.UIElements" noNamespaceSchemaLocation="../../../UIElementsSchema/UIElements.xsd" editor-extension-mode="False">
+    <ui:VisualElement style="flex-grow: 1; position: absolute; width: 100%; height: 100%; background-color: rgb(131, 131, 186);">
+        <ui:Label text="SnakeVSBlock" style="position: absolute; align-self: center; top: 10%; -unity-text-align: upper-center; font-size: 100px; -unity-font-style: bold;"/>
+        <ui:Button text="Play" name="PlayButton" style="position: absolute; align-self: center; bottom: 50%; font-size: 50px;"/>
+        <ui:Button text="Quit" name="QuitButton" style="position: absolute; align-self: center; bottom: 40%; font-size: 50px;"/>
+        <ui:VisualElement name="Scores" style="flex-grow: 1; position: absolute; font-size: 50px; top: 258px; left: 796px;">
+            <ui:Label text="LastScore:" style="flex-direction: row; justify-content: flex-end;">
+                <ui:Label text="0" name="Score" style="right: -300px;"/>
+            </ui:Label>
+            <ui:Label text="Highscore:" style="flex-direction: row; justify-content: flex-end;">
+                <ui:Label text="0" name="HighScore" style="right: -300px;"/>
+            </ui:Label>
+        </ui:VisualElement>
+    </ui:VisualElement>
+</ui:UXML>
